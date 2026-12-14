@@ -1,0 +1,11 @@
+# R and macOS local files
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.Renviron
+.DS_Store
+__MACOSX/
+# Source data and intermediate records (download separately)
+data/raw/
+data/processed/
